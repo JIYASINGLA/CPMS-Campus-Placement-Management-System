@@ -31,13 +31,6 @@ CPMS replaces the manual placement process with a digital, organized workflow co
 - Apply for eligible jobs and track applications and statuses
 - View placement details
 
-### 🏢 Recruiter / Company Module
-
-- Create company profiles
-- Post jobs with requirements and eligibility criteria
-- View applicants, shortlist students, and update application statuses
-- Manage recruitment drives
-
 ### 👨‍💼 Admin / Placement Cell (TPO) Module
 
 - Manage students, companies, jobs, and placement drives
@@ -48,7 +41,7 @@ CPMS replaces the manual placement process with a digital, organized workflow co
 - Create and manage mentor accounts
 - Assign mentors to classes, sections, and groups
 
-### 👨‍🏫 Mentor Tracking Module
+### 👨‍🏫 Teacher / Mentor Tracking Module
 
 The mentor dashboard helps teachers monitor students assigned to their classes. It shows:
 
