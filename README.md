@@ -41,7 +41,7 @@ CPMS replaces the manual placement process with a digital, organized workflow co
 - Create and manage mentor accounts
 - Assign mentors to classes, sections, and groups
 
-### 👨‍🏫 Teacher / Mentor Tracking Module
+### 👨‍🏫 Teacher / Mentor Module
 
 The mentor dashboard helps teachers monitor students assigned to their classes. It shows:
 
