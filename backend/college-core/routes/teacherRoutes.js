@@ -1,0 +1,12 @@
+import express from "express";
+import authMiddleware from "../middleware/authMiddleware.js";
+import { getTeacherMe,getTeacherDrives,getTeacherStudents,getTeacherSummary,getTeacherActivity } from "../controllers/teacherController.js";
+const router=express.Router();
+router.use(authMiddleware);
+router.use((req,res,next)=>req.user?.role==="TEACHER"?next():res.status(403).json({success:false,message:"Mentor access only"}));
+router.get("/me",getTeacherMe);
+router.get("/drives",getTeacherDrives);
+router.get("/students",getTeacherStudents);
+router.get("/registration-summary",getTeacherSummary);
+router.get("/recent-activity",getTeacherActivity);
+export default router;
